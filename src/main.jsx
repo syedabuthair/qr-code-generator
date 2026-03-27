@@ -6,8 +6,7 @@ import QrCode from './QrCode.jsx'
 
 createRoot(document.getElementById('root')).render(
   <StrictMode>
-    <App />
+    <QrCode></QrCode>
      
-
   </StrictMode>
 )
